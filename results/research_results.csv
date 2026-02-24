@@ -1,0 +1,13 @@
+Metric,Result
+Sample Size (N),50
+Chosen Sustainable Product (A),37
+Chosen Conventional Product (B),13
+Percentage Choosing A,74%
+Binomial Test p-value,0.000936
+Mean Likelihood (A),4.14
+Mean Likelihood (B),1.92
+Welch t-test p-value,4.33e-10
+Correlation (Env Concern vs Likelihood),0.81
+Regression R-squared,0.651
+Regression Coefficient (Env Concern),0.894
+Regression p-value,< 0.001
